@@ -1,0 +1,25 @@
+<!DOCTYPE html> ---> html version 5 ko reperesent krta hai
+
+HTML ---> HyperText Markup Language
+
+CSS  ---> Cascading Style Sheet ---> hii file just styling 
+use thindi aaye
+
+
+Google ---> github.com ---> source code ke manage kando aaye
+
+
+ctrl + shift + esc ke neeche wala btn
+
+commands:
+
+1.  git init
+
+2.  git remote add origin url
+i.e.,    git remote add origin https://github.com/salarahmedmemon/10-12-2025.git
+
+3.  git add .
+
+4.  git commit -m "message"
+
+5.  git push origin master
